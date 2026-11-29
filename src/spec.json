@@ -1,0 +1,189 @@
+{
+  "title": "Registro presenze del laboratorio",
+  "description": "Consultazione delle presenze, degli orari e delle attività svolte durante gli incontri del laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Elenco delle presenze registrate agli incontri.",
+      "metrics": [
+        {
+          "label": "Registrazioni",
+          "value": "8"
+        },
+        {
+          "label": "Presenti",
+          "value": "6"
+        },
+        {
+          "label": "Uscite anticipate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Lumo",
+          "14:00",
+          "16:00",
+          "Esperimenti con semi"
+        ],
+        [
+          "12/05/2025",
+          "Vela",
+          "14:05",
+          "16:00",
+          "Disegno di foglie"
+        ],
+        [
+          "12/05/2025",
+          "Nubi",
+          "14:00",
+          "15:30",
+          "Osservazione del terreno"
+        ],
+        [
+          "14/05/2025",
+          "Lumo",
+          "14:00",
+          "16:00",
+          "Diario delle scoperte"
+        ],
+        [
+          "14/05/2025",
+          "Vela",
+          "14:10",
+          "16:00",
+          "Esperimenti con semi"
+        ],
+        [
+          "14/05/2025",
+          "Nubi",
+          "14:00",
+          "16:00",
+          "Disegno di foglie"
+        ],
+        [
+          "16/05/2025",
+          "Lumo",
+          "14:00",
+          "16:00",
+          "Osservazione del terreno"
+        ],
+        [
+          "16/05/2025",
+          "Vela",
+          "Assente",
+          "—",
+          "—"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Riepilogo degli incontri e delle attività realizzate dal gruppo.",
+      "metrics": [
+        {
+          "label": "Incontri",
+          "value": "8"
+        },
+        {
+          "label": "Attività di osservazione",
+          "value": "3"
+        },
+        {
+          "label": "Attività creative",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Attività svolta",
+        "Materiali",
+        "Note"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Lumo",
+          "Esperimenti con semi",
+          "Semi e vasetti",
+          "Avvio della semina"
+        ],
+        [
+          "12/05/2025",
+          "Vela",
+          "Disegno di foglie",
+          "Matite e carta",
+          "Confronto delle forme"
+        ],
+        [
+          "12/05/2025",
+          "Nubi",
+          "Osservazione del terreno",
+          "Lenti e campioni",
+          "Terreno umido"
+        ],
+        [
+          "14/05/2025",
+          "Lumo",
+          "Diario delle scoperte",
+          "Quaderno",
+          "Annotazioni illustrate"
+        ],
+        [
+          "14/05/2025",
+          "Vela",
+          "Esperimenti con semi",
+          "Semi e vasetti",
+          "Prima osservazione"
+        ],
+        [
+          "14/05/2025",
+          "Nubi",
+          "Disegno di foglie",
+          "Matite e carta",
+          "Foglie raccolte nel laboratorio"
+        ],
+        [
+          "16/05/2025",
+          "Lumo",
+          "Osservazione del terreno",
+          "Lenti e campioni",
+          "Confronto dei campioni"
+        ],
+        [
+          "16/05/2025",
+          "Vela",
+          "—",
+          "—",
+          "Assenza registrata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Attività svolta",
+        "Materiali",
+        "Note"
+      ]
+    }
+  ]
+}
